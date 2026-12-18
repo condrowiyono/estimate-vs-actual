@@ -1,0 +1,3 @@
+Kode_Epic,Kode_Proyek,Tim,Estimasi_Dev_Saat_Mulai,Estimasi_Dev_Akhir,Jumlah_Perubahan_Dev,Perubahan_Dev_Bersama_Total,Hari_Ke_Perubahan_Pertama_Dev,Estimasi_QA_Saat_Mulai,Estimasi_QA_Akhir,Jumlah_Perubahan_QA,Perubahan_QA_Bersama_Total,Hari_Ke_Perubahan_Pertama_QA,In_Progress_Time
+E00088,P1321,T06,11.0,11.0,0,0,NULL,NULL,NULL,NULL,NULL,NULL,10.351
+E00655,P1321,T06,1.0,1.0,0,0,NULL,NULL,NULL,NULL,NULL,NULL,0.0
