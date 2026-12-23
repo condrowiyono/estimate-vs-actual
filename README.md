@@ -1,9 +1,9 @@
 # Paket Replikasi: Keterkaitan Estimasi dan Realisasi *Effort* pada Tim Lintas Situs di Perusahaan Dompet Digital
 
-Repositori ini memuat dataset tersamar dan notebook Jupyter untuk analisis kuantitatif pada Karya Akhir dengan judul
-yang sama. Karya Akhir tersebut disusun di Program Studi Magister Teknologi Informasi, Fakultas Ilmu Komputer,
-Universitas Indonesia. Angka, tabel, dan gambar analisis
-kuantitatif di dalamnya dihasilkan dari notebook di repositori ini.
+Repositori ini memuat dataset tersamar, notebook Jupyter, dan transkrip wawancara tersamar untuk Karya Akhir dengan
+judul yang sama. Karya Akhir tersebut disusun di Program Studi Magister Teknologi Informasi, Fakultas Ilmu Komputer,
+Universitas Indonesia. Angka, tabel, dan gambar analisis kuantitatif di dalamnya dihasilkan dari notebook di
+repositori ini.
 
 ## 1. Latar Penelitian
 
@@ -60,6 +60,8 @@ Notebooks/
   P2_Estimasi_Ulang_Epic.ipynb
   Rangkuman_Proposisi_dan_Sensitivitas.ipynb
   fungsi.py                          pembacaan dataset, statistik, uji permutasi, bantuan gambar
+Transkrip wawancara/
+  N1.md ... N4.md                    transkrip wawancara konfirmasi, satu berkas per narasumber
 ```
 
 Tabel berikut memuat isi setiap notebook dan dataset yang dipakainya.
@@ -71,6 +73,14 @@ Tabel berikut memuat isi setiap notebook dan dataset yang dipakainya.
 | `P2_Konsistensi` | Median rasio realisasi/estimasi per kelompok, uji permutasi, arah per tim, kelas ukuran estimasi, kelas jumlah *assignee* | `P1 dan P2` |
 | `P2_Estimasi_Ulang_Epic` | Estimasi ulang *Epic* sesudah pengembangan dimulai; rasio dipecah menjadi penjadwalan, pengembangan, dan sisa | `Estimasi ulang Epic`, `P1 dan P2` |
 | `Rangkuman_Proposisi_dan_Sensitivitas` | Putusan P1 dan P2 serta dua analisis sensitivitas | `P1 dan P2` |
+
+### Transkrip wawancara
+
+Wawancara konfirmasi dilakukan dengan empat narasumber: N1 (*Project Manager*), N2 (*Product Manager*), N3 (*Tech
+Lead*), dan N4 (*Engineering Manager*). Setiap transkrip disusun menurut pertanyaan panduan K1–K7 dan ditulis dalam
+bahasa wawancaranya, yaitu bahasa Inggris untuk N1 dan N4 serta bahasa Indonesia untuk N2 dan N3. Kata pengisi,
+pengulangan kata, jeda, dan percakapan di luar topik dihapus, sedangkan kata-kata narasumber dipertahankan. Bagian
+yang diisi dari catatan peneliti diberi tanda.
 
 ## 4. Kamus Data
 
@@ -143,6 +153,11 @@ replikasi hanya dapat dimulai dari dataset tersamar, bukan dari ekspor data ment
 
 Catatan waktu kerja tidak tersedia sehingga realisasi *effort* diperlakukan sebagai proksi. Pemeriksaan di notebook
 `0_Penyaringan_Sampel_dan_Proksi_Realisasi` menilai kewajaran proksi itu dan belum memvalidasinya.
+
+Dalam transkrip wawancara, nama orang, tim, proyek, aplikasi internal, dan kota diganti dengan samaran seperti `[N1]`,
+`[orang 1]`, atau `[tim 1]`. Samaran yang sama merujuk pada hal yang sama di keempat transkrip. Peta samarannya tidak
+disimpan di repositori ini. Bagian yang menyangkut penilaian terhadap rekan kerja atau dapat mengungkap identitas
+dihapus dan ditandai dengan `[bagian dihapus demi kerahasiaan]`.
 
 ## Daftar Pustaka
 
